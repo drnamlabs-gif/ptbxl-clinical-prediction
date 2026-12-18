@@ -1,0 +1,80 @@
+{
+  "P1 artifact annotation flags only": {
+    "n_features": 6,
+    "C": 0.001,
+    "val_auroc": 0.5230997186476638,
+    "test_auroc": 0.5377464947987335,
+    "test_auroc_clean_subset": 0.5
+  },
+  "P2 spectral shape only (LF share, HF share, flatness)": {
+    "n_features": 36,
+    "C": 0.1,
+    "val_auroc": 0.7256226650062266,
+    "test_auroc": 0.7080483943916779,
+    "test_auroc_clean_subset": 0.7201232007954698
+  },
+  "P3 recording device only": {
+    "n_features": 12,
+    "C": 0.001,
+    "val_auroc": 0.6492960426179604,
+    "test_auroc": 0.6343945047489824,
+    "test_auroc_clean_subset": 0.6302581638716093
+  },
+  "step 0: demographics only": {
+    "n_features": 2,
+    "C": 0.01,
+    "val_auroc": 0.6995543332872101,
+    "test_auroc": 0.693322591587517,
+    "test_auroc_clean_subset": 0.6908933270277808
+  },
+  "step 0: signal statistics + demographics": {
+    "n_features": 86,
+    "C": 1.0,
+    "val_auroc": 0.7975658410589918,
+    "test_auroc": 0.7944832654907281,
+    "test_auroc_clean_subset": 0.8047655425806686
+  },
+  "P5 same features after 0.5 Hz high pass": {
+    "n_features": 86,
+    "C": 1.0,
+    "val_auroc": 0.8115492827821594,
+    "test_auroc": 0.7981309362279512,
+    "test_auroc_clean_subset": 0.8107994713036729
+  },
+  "P5b high passed signal features, no demographics": {
+    "n_features": 84,
+    "C": 1.0,
+    "val_auroc": 0.8035411189520778,
+    "test_auroc": 0.7805687471732249,
+    "test_auroc_clean_subset": 0.7961390616852801
+  },
+  "P6 demographics + device": {
+    "n_features": 14,
+    "C": 1.0,
+    "val_auroc": 0.7270571006872377,
+    "test_auroc": 0.7160210312075984,
+    "test_auroc_clean_subset": 0.7156401954721283
+  },
+  "P6b high passed features + demographics + device": {
+    "n_features": 98,
+    "C": 1.0,
+    "val_auroc": 0.8176225727595592,
+    "test_auroc": 0.806403211216644,
+    "test_auroc_clean_subset": 0.8184049377326688
+  },
+  "P5_delta_auroc": [
+    0.0034942473353049507,
+    -0.006914858837879295,
+    0.013821021923080195
+  ],
+  "device_adds_to_demographics": [
+    0.022691689468131396,
+    0.007955563025931789,
+    0.03707597433773156
+  ],
+  "signal_adds_over_device": [
+    0.09010239869398184,
+    0.06940997345687304,
+    0.11392944014913647
+  ]
+}

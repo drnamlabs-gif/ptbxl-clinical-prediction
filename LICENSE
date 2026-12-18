@@ -1,0 +1,35 @@
+MIT License
+
+Copyright (c) 2026 Nam H. Le
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+The MIT license above covers the code in this repository.
+
+The PTB-XL dataset is NOT included in this repository and is NOT covered by
+this license. PTB-XL v1.0.3 is published by Wagner et al. on PhysioNet under
+the Open Data Commons Attribution License v1.0 (ODC-BY 1.0). Derived feature
+matrices and model predictions distributed here under `steps/*/results/` are
+derived works of that dataset and carry the same attribution requirement.
+
+  Wagner, P., Strodthoff, N., Bousseljot, R., Samek, W., Schaeffter, T.
+  PTB-XL, a large publicly available electrocardiography dataset (v1.0.3).
+  PhysioNet. https://doi.org/10.13026/kfzx-aw45

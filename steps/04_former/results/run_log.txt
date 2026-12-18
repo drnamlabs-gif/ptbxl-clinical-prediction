@@ -1,0 +1,321 @@
+device: NVIDIA GeForce RTX 5090 (sm_120)
+
+=== data ===
+signals (21388, 12, 1000) float32, high passed at 0.5 Hz
+per-lead scale (mV at the 99th percentile of |x| on train):
+  0.71  0.67  0.64  0.62  0.59  0.55  0.98  1.43  1.33  1.28  1.19  0.97
+  train n= 17084  prevalence 25.63%
+  val   n=  2146  prevalence 25.16%
+  test  n=  2158  prevalence 25.49%
+
+=== beat tokens ===
+loaded cached beat tokens (21388, 12, 1056)
+  beats per record: median 11, p5 8, p95 16, saturating the budget of 16: 8.6%
+  records with no usable beat: 7
+
+references carried in: step 2 0.9176, step 3 CNN 0.9359
+
+=== PatchFormer ===
+  1.56M parameters (step 3 CNN was 1.66M)
+  [PatchFormer s0] epoch   0  loss 0.4875  val AUROC 0.8525  best 0.8525  (2s)
+  [PatchFormer s0] epoch   5  loss 0.3367  val AUROC 0.8991  best 0.8991  (13s)
+  [PatchFormer s0] epoch  10  loss 0.3312  val AUROC 0.9016  best 0.9082  (24s)
+  [PatchFormer s0] epoch  15  loss 0.3275  val AUROC 0.9010  best 0.9082  (35s)
+  [PatchFormer s0] epoch  20  loss 0.3224  val AUROC 0.9059  best 0.9112  (46s)
+  [PatchFormer s0] epoch  25  loss 0.3188  val AUROC 0.9051  best 0.9129  (57s)
+  [PatchFormer s0] epoch  30  loss 0.3101  val AUROC 0.9096  best 0.9152  (68s)
+  [PatchFormer s0] epoch  35  loss 0.2978  val AUROC 0.9064  best 0.9152  (79s)
+  [PatchFormer s0] stopped early at epoch 36
+  seed 0: val 0.9152  test 0.9082  (81s)
+  [PatchFormer s1] epoch   0  loss 0.5014  val AUROC 0.8421  best 0.8421  (2s)
+  [PatchFormer s1] epoch   5  loss 0.3463  val AUROC 0.8946  best 0.8946  (13s)
+  [PatchFormer s1] epoch  10  loss 0.3366  val AUROC 0.9014  best 0.9014  (24s)
+  [PatchFormer s1] epoch  15  loss 0.3337  val AUROC 0.8981  best 0.9014  (35s)
+  [PatchFormer s1] epoch  20  loss 0.3238  val AUROC 0.9001  best 0.9040  (45s)
+  [PatchFormer s1] epoch  25  loss 0.3220  val AUROC 0.9020  best 0.9043  (56s)
+  [PatchFormer s1] epoch  30  loss 0.3136  val AUROC 0.9034  best 0.9055  (67s)
+  [PatchFormer s1] epoch  35  loss 0.3092  val AUROC 0.9066  best 0.9066  (78s)
+  [PatchFormer s1] epoch  40  loss 0.2946  val AUROC 0.9089  best 0.9089  (89s)
+  [PatchFormer s1] epoch  45  loss 0.2944  val AUROC 0.9085  best 0.9115  (100s)
+  [PatchFormer s1] epoch  50  loss 0.2892  val AUROC 0.9121  best 0.9162  (111s)
+  [PatchFormer s1] epoch  55  loss 0.2813  val AUROC 0.9167  best 0.9184  (122s)
+  [PatchFormer s1] epoch  60  loss 0.2719  val AUROC 0.9163  best 0.9184  (133s)
+  [PatchFormer s1] stopped early at epoch 64
+  seed 1: val 0.9184  test 0.9123  (142s)
+  [PatchFormer s2] epoch   0  loss 0.5087  val AUROC 0.8410  best 0.8410  (2s)
+  [PatchFormer s2] epoch   5  loss 0.3543  val AUROC 0.8945  best 0.8945  (13s)
+  [PatchFormer s2] epoch  10  loss 0.3304  val AUROC 0.8994  best 0.9020  (24s)
+  [PatchFormer s2] epoch  15  loss 0.3323  val AUROC 0.8933  best 0.9052  (35s)
+  [PatchFormer s2] epoch  20  loss 0.3260  val AUROC 0.9013  best 0.9052  (46s)
+  [PatchFormer s2] epoch  25  loss 0.3112  val AUROC 0.9022  best 0.9073  (57s)
+  [PatchFormer s2] epoch  30  loss 0.3091  val AUROC 0.9114  best 0.9123  (67s)
+  [PatchFormer s2] epoch  35  loss 0.3023  val AUROC 0.9126  best 0.9126  (78s)
+  [PatchFormer s2] epoch  40  loss 0.2985  val AUROC 0.9147  best 0.9160  (89s)
+  [PatchFormer s2] epoch  45  loss 0.2908  val AUROC 0.9177  best 0.9193  (100s)
+  [PatchFormer s2] epoch  50  loss 0.2887  val AUROC 0.9207  best 0.9216  (111s)
+  [PatchFormer s2] epoch  55  loss 0.2770  val AUROC 0.9214  best 0.9234  (122s)
+  [PatchFormer s2] epoch  60  loss 0.2724  val AUROC 0.9237  best 0.9239  (133s)
+  [PatchFormer s2] epoch  65  loss 0.2677  val AUROC 0.9252  best 0.9255  (144s)
+  [PatchFormer s2] epoch  70  loss 0.2613  val AUROC 0.9264  best 0.9264  (155s)
+  [PatchFormer s2] epoch  75  loss 0.2613  val AUROC 0.9261  best 0.9265  (166s)
+  [PatchFormer s2] epoch  79  loss 0.2631  val AUROC 0.9262  best 0.9265  (174s)
+  seed 2: val 0.9265  test 0.9187  (174s)
+  [PatchFormer s3] epoch   0  loss 0.4940  val AUROC 0.8392  best 0.8392  (2s)
+  [PatchFormer s3] epoch   5  loss 0.3473  val AUROC 0.8934  best 0.8934  (13s)
+  [PatchFormer s3] epoch  10  loss 0.3340  val AUROC 0.9026  best 0.9026  (24s)
+  [PatchFormer s3] epoch  15  loss 0.3250  val AUROC 0.9012  best 0.9026  (35s)
+  [PatchFormer s3] epoch  20  loss 0.3197  val AUROC 0.9007  best 0.9053  (46s)
+  [PatchFormer s3] epoch  25  loss 0.3151  val AUROC 0.9035  best 0.9097  (56s)
+  [PatchFormer s3] epoch  30  loss 0.3041  val AUROC 0.9123  best 0.9123  (67s)
+  [PatchFormer s3] epoch  35  loss 0.3015  val AUROC 0.9121  best 0.9123  (78s)
+  [PatchFormer s3] epoch  40  loss 0.2951  val AUROC 0.9169  best 0.9169  (89s)
+  [PatchFormer s3] epoch  45  loss 0.2881  val AUROC 0.9182  best 0.9199  (100s)
+  [PatchFormer s3] epoch  50  loss 0.2789  val AUROC 0.9140  best 0.9199  (111s)
+  [PatchFormer s3] stopped early at epoch 54
+  seed 3: val 0.9199  test 0.9073  (120s)
+  [PatchFormer s4] epoch   0  loss 0.4952  val AUROC 0.8298  best 0.8298  (2s)
+  [PatchFormer s4] epoch   5  loss 0.3466  val AUROC 0.8966  best 0.8966  (13s)
+  [PatchFormer s4] epoch  10  loss 0.3320  val AUROC 0.9058  best 0.9058  (24s)
+  [PatchFormer s4] epoch  15  loss 0.3279  val AUROC 0.9024  best 0.9072  (35s)
+  [PatchFormer s4] epoch  20  loss 0.3232  val AUROC 0.9065  best 0.9126  (46s)
+  [PatchFormer s4] epoch  25  loss 0.3170  val AUROC 0.9089  best 0.9126  (57s)
+  [PatchFormer s4] stopped early at epoch 29
+  seed 4: val 0.9126  test 0.8989  (65s)
+  seeds: test AUROC 0.9091 +- 0.0065   ensemble 0.9229
+
+=== HybridFormer ===
+  1.77M parameters (step 3 CNN was 1.66M)
+  [HybridFormer s0] epoch   0  loss 0.4280  val AUROC 0.8902  best 0.8902  (2s)
+  [HybridFormer s0] epoch   5  loss 0.3083  val AUROC 0.9183  best 0.9183  (13s)
+  [HybridFormer s0] epoch  10  loss 0.2865  val AUROC 0.9179  best 0.9272  (24s)
+  [HybridFormer s0] epoch  15  loss 0.2674  val AUROC 0.9290  best 0.9309  (35s)
+  [HybridFormer s0] epoch  20  loss 0.2452  val AUROC 0.9294  best 0.9309  (46s)
+  [HybridFormer s0] stopped early at epoch 23
+  seed 0: val 0.9309  test 0.9210  (53s)
+  [HybridFormer s1] epoch   0  loss 0.4317  val AUROC 0.8908  best 0.8908  (2s)
+  [HybridFormer s1] epoch   5  loss 0.3047  val AUROC 0.9233  best 0.9237  (13s)
+  [HybridFormer s1] epoch  10  loss 0.2835  val AUROC 0.9197  best 0.9275  (24s)
+  [HybridFormer s1] epoch  15  loss 0.2640  val AUROC 0.9243  best 0.9275  (35s)
+  [HybridFormer s1] epoch  20  loss 0.2458  val AUROC 0.9312  best 0.9312  (46s)
+  [HybridFormer s1] epoch  25  loss 0.2307  val AUROC 0.9244  best 0.9333  (57s)
+  [HybridFormer s1] epoch  30  loss 0.2159  val AUROC 0.9295  best 0.9359  (68s)
+  [HybridFormer s1] epoch  35  loss 0.1976  val AUROC 0.9283  best 0.9359  (79s)
+  [HybridFormer s1] stopped early at epoch 39
+  seed 1: val 0.9359  test 0.9289  (88s)
+  [HybridFormer s2] epoch   0  loss 0.4465  val AUROC 0.8909  best 0.8909  (2s)
+  [HybridFormer s2] epoch   5  loss 0.3129  val AUROC 0.9079  best 0.9148  (13s)
+  [HybridFormer s2] epoch  10  loss 0.2865  val AUROC 0.9173  best 0.9260  (24s)
+  [HybridFormer s2] epoch  15  loss 0.2671  val AUROC 0.9275  best 0.9293  (35s)
+  [HybridFormer s2] epoch  20  loss 0.2540  val AUROC 0.9319  best 0.9321  (46s)
+  [HybridFormer s2] epoch  25  loss 0.2281  val AUROC 0.9326  best 0.9326  (57s)
+  [HybridFormer s2] epoch  30  loss 0.2168  val AUROC 0.9321  best 0.9334  (68s)
+  [HybridFormer s2] epoch  35  loss 0.1980  val AUROC 0.9338  best 0.9338  (79s)
+  [HybridFormer s2] epoch  40  loss 0.1745  val AUROC 0.9246  best 0.9338  (90s)
+  [HybridFormer s2] epoch  45  loss 0.1534  val AUROC 0.9241  best 0.9338  (101s)
+  [HybridFormer s2] stopped early at epoch 45
+  seed 2: val 0.9338  test 0.9319  (101s)
+  [HybridFormer s3] epoch   0  loss 0.4245  val AUROC 0.8847  best 0.8847  (2s)
+  [HybridFormer s3] epoch   5  loss 0.3126  val AUROC 0.9176  best 0.9176  (13s)
+  [HybridFormer s3] epoch  10  loss 0.2931  val AUROC 0.9276  best 0.9276  (24s)
+  [HybridFormer s3] epoch  15  loss 0.2701  val AUROC 0.9297  best 0.9308  (35s)
+  [HybridFormer s3] epoch  20  loss 0.2509  val AUROC 0.9262  best 0.9332  (46s)
+  [HybridFormer s3] epoch  25  loss 0.2291  val AUROC 0.9307  best 0.9363  (57s)
+  [HybridFormer s3] epoch  30  loss 0.2122  val AUROC 0.9375  best 0.9385  (68s)
+  [HybridFormer s3] epoch  35  loss 0.1953  val AUROC 0.9302  best 0.9385  (79s)
+  [HybridFormer s3] stopped early at epoch 36
+  seed 3: val 0.9385  test 0.9285  (81s)
+  [HybridFormer s4] epoch   0  loss 0.4390  val AUROC 0.8863  best 0.8863  (2s)
+  [HybridFormer s4] epoch   5  loss 0.3078  val AUROC 0.9202  best 0.9202  (13s)
+  [HybridFormer s4] epoch  10  loss 0.2844  val AUROC 0.9229  best 0.9264  (24s)
+  [HybridFormer s4] epoch  15  loss 0.2671  val AUROC 0.9266  best 0.9319  (35s)
+  [HybridFormer s4] epoch  20  loss 0.2480  val AUROC 0.9178  best 0.9348  (46s)
+  [HybridFormer s4] epoch  25  loss 0.2319  val AUROC 0.9370  best 0.9370  (57s)
+  [HybridFormer s4] epoch  30  loss 0.2136  val AUROC 0.9302  best 0.9370  (68s)
+  [HybridFormer s4] epoch  35  loss 0.1921  val AUROC 0.9301  best 0.9370  (79s)
+  [HybridFormer s4] stopped early at epoch 35
+  seed 4: val 0.9370  test 0.9300  (79s)
+  seeds: test AUROC 0.9281 +- 0.0037   ensemble 0.9356
+
+=== BeatFormer ===
+  1.59M parameters (step 3 CNN was 1.66M)
+  [BeatFormer s0] epoch   0  loss 0.4969  val AUROC 0.8733  best 0.8733  (3s)
+  [BeatFormer s0] epoch   5  loss 0.3215  val AUROC 0.9061  best 0.9071  (15s)
+  [BeatFormer s0] epoch  10  loss 0.2951  val AUROC 0.9123  best 0.9199  (28s)
+  [BeatFormer s0] epoch  15  loss 0.2763  val AUROC 0.9143  best 0.9247  (40s)
+  [BeatFormer s0] epoch  20  loss 0.2559  val AUROC 0.9281  best 0.9291  (53s)
+  [BeatFormer s0] epoch  25  loss 0.2427  val AUROC 0.9180  best 0.9291  (65s)
+  [BeatFormer s0] stopped early at epoch 27
+  seed 0: val 0.9291  test 0.9261  (70s)
+  [BeatFormer s1] epoch   0  loss 0.4477  val AUROC 0.8725  best 0.8725  (3s)
+  [BeatFormer s1] epoch   5  loss 0.3290  val AUROC 0.8639  best 0.9108  (15s)
+  [BeatFormer s1] epoch  10  loss 0.2933  val AUROC 0.9153  best 0.9153  (27s)
+  [BeatFormer s1] epoch  15  loss 0.2826  val AUROC 0.9172  best 0.9229  (40s)
+  [BeatFormer s1] epoch  20  loss 0.2597  val AUROC 0.9232  best 0.9232  (52s)
+  [BeatFormer s1] epoch  25  loss 0.2406  val AUROC 0.9257  best 0.9291  (65s)
+  [BeatFormer s1] epoch  30  loss 0.2301  val AUROC 0.9264  best 0.9291  (77s)
+  [BeatFormer s1] stopped early at epoch 33
+  seed 1: val 0.9291  test 0.9247  (85s)
+  [BeatFormer s2] epoch   0  loss 0.4786  val AUROC 0.8582  best 0.8582  (3s)
+  [BeatFormer s2] epoch   5  loss 0.3270  val AUROC 0.9016  best 0.9052  (15s)
+  [BeatFormer s2] epoch  10  loss 0.3013  val AUROC 0.9163  best 0.9198  (28s)
+  [BeatFormer s2] epoch  15  loss 0.2865  val AUROC 0.9254  best 0.9254  (40s)
+  [BeatFormer s2] epoch  20  loss 0.2670  val AUROC 0.9287  best 0.9287  (53s)
+  [BeatFormer s2] epoch  25  loss 0.2437  val AUROC 0.9271  best 0.9287  (65s)
+  [BeatFormer s2] epoch  30  loss 0.2348  val AUROC 0.9252  best 0.9304  (78s)
+  [BeatFormer s2] epoch  35  loss 0.2143  val AUROC 0.9269  best 0.9304  (91s)
+  [BeatFormer s2] stopped early at epoch 36
+  seed 2: val 0.9304  test 0.9244  (93s)
+  [BeatFormer s3] epoch   0  loss 0.4651  val AUROC 0.8714  best 0.8714  (3s)
+  [BeatFormer s3] epoch   5  loss 0.3146  val AUROC 0.9136  best 0.9136  (15s)
+  [BeatFormer s3] epoch  10  loss 0.2936  val AUROC 0.9197  best 0.9197  (28s)
+  [BeatFormer s3] epoch  15  loss 0.2751  val AUROC 0.9234  best 0.9234  (40s)
+  [BeatFormer s3] epoch  20  loss 0.2587  val AUROC 0.9258  best 0.9270  (53s)
+  [BeatFormer s3] epoch  25  loss 0.2490  val AUROC 0.9268  best 0.9294  (65s)
+  [BeatFormer s3] epoch  30  loss 0.2382  val AUROC 0.9276  best 0.9294  (78s)
+  [BeatFormer s3] stopped early at epoch 34
+  seed 3: val 0.9294  test 0.9204  (88s)
+  [BeatFormer s4] epoch   0  loss 0.4597  val AUROC 0.8712  best 0.8712  (3s)
+  [BeatFormer s4] epoch   5  loss 0.3188  val AUROC 0.9096  best 0.9096  (15s)
+  [BeatFormer s4] epoch  10  loss 0.2966  val AUROC 0.9185  best 0.9196  (28s)
+  [BeatFormer s4] epoch  15  loss 0.2778  val AUROC 0.9199  best 0.9211  (40s)
+  [BeatFormer s4] epoch  20  loss 0.2583  val AUROC 0.9236  best 0.9258  (53s)
+  [BeatFormer s4] epoch  25  loss 0.2432  val AUROC 0.9225  best 0.9258  (66s)
+  [BeatFormer s4] epoch  30  loss 0.2355  val AUROC 0.9266  best 0.9289  (78s)
+  [BeatFormer s4] epoch  35  loss 0.2134  val AUROC 0.9227  best 0.9289  (91s)
+  [BeatFormer s4] stopped early at epoch 37
+  seed 4: val 0.9289  test 0.9258  (96s)
+  seeds: test AUROC 0.9243 +- 0.0020   ensemble 0.9312
+
+=== BeatFormer with the beats shuffled at test time ===
+  in order  0.9312
+  shuffled  0.9322
+  shuffled minus ordered: +0.0010 [-0.0002, +0.0022]  crosses zero
+
+=== three axes on the test fold, fold 10 ===
+
+best transformer by VALIDATION AUROC: HybridFormer (0.9427 on fold 9)
+
+step 2 morphology + Platt
+  n=2158  positives=550  prevalence=25.49%
+  AUROC 0.9176   AUPRC 0.8061   Brier 0.0981
+  calibration intercept +0.116 (0 is ideal), slope 1.065 (1 is ideal)
+  mean predicted risk 24.34% vs observed 25.49%
+  decision thresholds
+       pt  flagged%   sens   spec    ppv  NB model    NB all     gain
+     0.10      48.2  0.944  0.675  0.499    0.2136    0.1721  +0.0416
+     0.20      36.6  0.869  0.807  0.606    0.1855    0.0686  +0.1169
+     0.30      29.5  0.796  0.877  0.689    0.1636   -0.0645  +0.1636
+
+step 3 CNN + Platt
+  n=2158  positives=550  prevalence=25.49%
+  AUROC 0.9359   AUPRC 0.8613   Brier 0.0836
+  calibration intercept +0.004 (0 is ideal), slope 0.977 (1 is ideal)
+  mean predicted risk 25.46% vs observed 25.49%
+  decision thresholds
+       pt  flagged%   sens   spec    ppv  NB model    NB all     gain
+     0.10      46.0  0.945  0.706  0.524    0.2166    0.1721  +0.0445
+     0.20      36.8  0.885  0.809  0.613    0.1901    0.0686  +0.1215
+     0.30      31.1  0.849  0.873  0.695    0.1757   -0.0645  +0.1757
+
+PatchFormer, raw
+  n=2158  positives=550  prevalence=25.49%
+  AUROC 0.9229   AUPRC 0.8283   Brier 0.0936
+  calibration intercept +0.348 (0 is ideal), slope 0.953 (1 is ideal)
+  mean predicted risk 22.55% vs observed 25.49%
+  decision thresholds
+       pt  flagged%   sens   spec    ppv  NB model    NB all     gain
+     0.10      41.3  0.902  0.754  0.556    0.2095    0.1721  +0.0374
+     0.20      32.5  0.836  0.850  0.655    0.1851    0.0686  +0.1165
+     0.30      27.0  0.773  0.902  0.729    0.1656   -0.0645  +0.1656
+
+PatchFormer + Platt
+  n=2158  positives=550  prevalence=25.49%
+  AUROC 0.9229   AUPRC 0.8283   Brier 0.0922
+  calibration intercept +0.090 (0 is ideal), slope 0.979 (1 is ideal)
+  mean predicted risk 24.69% vs observed 25.49%
+  decision thresholds
+       pt  flagged%   sens   spec    ppv  NB model    NB all     gain
+     0.10      46.2  0.933  0.698  0.514    0.2127    0.1721  +0.0407
+     0.20      35.3  0.855  0.818  0.617    0.1840    0.0686  +0.1154
+     0.30      29.8  0.802  0.874  0.686    0.1642   -0.0645  +0.1642
+
+HybridFormer, raw
+  n=2158  positives=550  prevalence=25.49%
+  AUROC 0.9356   AUPRC 0.8559   Brier 0.0870
+  calibration intercept +0.045 (0 is ideal), slope 0.737 (1 is ideal)
+  mean predicted risk 25.20% vs observed 25.49%
+  decision thresholds
+       pt  flagged%   sens   spec    ppv  NB model    NB all     gain
+     0.10      40.4  0.924  0.774  0.583    0.2167    0.1721  +0.0446
+     0.20      33.7  0.878  0.848  0.664    0.1956    0.0686  +0.1270
+     0.30      29.8  0.835  0.886  0.714    0.1762   -0.0645  +0.1762
+
+HybridFormer + Platt
+  n=2158  positives=550  prevalence=25.49%
+  AUROC 0.9356   AUPRC 0.8559   Brier 0.0850
+  calibration intercept +0.038 (0 is ideal), slope 0.981 (1 is ideal)
+  mean predicted risk 25.17% vs observed 25.49%
+  decision thresholds
+       pt  flagged%   sens   spec    ppv  NB model    NB all     gain
+     0.10      44.3  0.938  0.726  0.539    0.2164    0.1721  +0.0443
+     0.20      35.7  0.891  0.826  0.636    0.1946    0.0686  +0.1260
+     0.30      30.4  0.840  0.880  0.705    0.1758   -0.0645  +0.1758
+
+BeatFormer, raw
+  n=2158  positives=550  prevalence=25.49%
+  AUROC 0.9312   AUPRC 0.8365   Brier 0.0902
+  calibration intercept +0.041 (0 is ideal), slope 0.902 (1 is ideal)
+  mean predicted risk 25.16% vs observed 25.49%
+  decision thresholds
+       pt  flagged%   sens   spec    ppv  NB model    NB all     gain
+     0.10      44.3  0.944  0.729  0.543    0.2181    0.1721  +0.0460
+     0.20      34.5  0.869  0.835  0.642    0.1907    0.0686  +0.1221
+     0.30      29.1  0.805  0.884  0.704    0.1683   -0.0645  +0.1683
+
+BeatFormer + Platt
+  n=2158  positives=550  prevalence=25.49%
+  AUROC 0.9312   AUPRC 0.8365   Brier 0.0899
+  calibration intercept +0.035 (0 is ideal), slope 0.975 (1 is ideal)
+  mean predicted risk 25.19% vs observed 25.49%
+  decision thresholds
+       pt  flagged%   sens   spec    ppv  NB model    NB all     gain
+     0.10      46.0  0.949  0.707  0.526    0.2176    0.1721  +0.0456
+     0.20      35.3  0.875  0.825  0.631    0.1903    0.0686  +0.1218
+     0.30      29.3  0.807  0.882  0.701    0.1682   -0.0645  +0.1682
+
+CNN + HybridFormer + Platt
+  n=2158  positives=550  prevalence=25.49%
+  AUROC 0.9372   AUPRC 0.8619   Brier 0.0833
+  calibration intercept +0.030 (0 is ideal), slope 0.992 (1 is ideal)
+  mean predicted risk 25.24% vs observed 25.49%
+  decision thresholds
+       pt  flagged%   sens   spec    ppv  NB model    NB all     gain
+     0.10      45.2  0.945  0.716  0.533    0.2175    0.1721  +0.0454
+     0.20      36.0  0.891  0.822  0.631    0.1939    0.0686  +0.1253
+     0.30      30.7  0.847  0.878  0.704    0.1770   -0.0645  +0.1770
+
+=== paired patient bootstrap against the step 3 CNN ===
+  PatchFormer                AUROC -0.0130 [-0.0206, -0.0060]
+  HybridFormer               AUROC -0.0003 [-0.0036, +0.0030]  crosses zero
+  BeatFormer                 AUROC -0.0047 [-0.0103, +0.0012]  crosses zero
+  CNN + HybridFormer         AUROC +0.0013 [-0.0004, +0.0030]  crosses zero
+
+  HybridFormer + Platt against the CNN on the other two axes
+  negative absolute calibration intercept    -0.0348 [-0.0632, +0.0582]  crosses zero
+  net benefit at pt = 0.2                    +0.0045 [-0.0001, +0.0090]  crosses zero
+
+  and HybridFormer + Platt against step 2 measured morphology
+  AUROC +0.0181 [+0.0069, +0.0287]
+
+=== by recording device ===
+  device              n      CNN  best former   intercept
+  CS-12             686   0.9188       0.9192      +0.173
+  CS-12   E         437   0.9600       0.9626      +0.574
+  AT-6 C 5.5        382   0.9529       0.9491      -0.469
+  AT-6     6        236   0.9457       0.9404      -0.424
+  AT-60    3        171   0.9257       0.9293      +0.376
+
+wrote results\former_results.json
+
+wrote figures\former_three_axes.png
+wrote figures\former_tokens.png

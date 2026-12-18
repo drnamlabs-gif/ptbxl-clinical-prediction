@@ -1,0 +1,248 @@
+device: NVIDIA GeForce RTX 5090 (sm_120)
+
+=== data ===
+signals (21388, 12, 1000) float32, high passed at 0.5 Hz
+per-lead scale (mV at the 99th percentile of |x| on train):
+  0.71  0.67  0.64  0.62  0.59  0.55  0.98  1.43  1.33  1.28  1.19  0.97
+  train n= 17084  prevalence 25.63%
+  val   n=  2146  prevalence 25.16%
+  test  n=  2158  prevalence 25.49%
+patient bootstrap: 1877 patients in the test fold, 2158 records, 1000 resamples
+
+=== reference: step 2 morphology model, refitted ===
+  201 features, l2 = 1.0
+  test AUROC 0.9176 (step 2 reported 0.9176; refit differs only by HistGB tie breaking)
+  Platt from fold 9: a = 0.936, b = +0.177
+
+=== 12 lead ===
+  [12 lead s0] epoch   0  loss 0.4642  val AUROC 0.8847  best 0.8847  (1s)
+  [12 lead s0] epoch   5  loss 0.3072  val AUROC 0.9133  best 0.9174  (5s)
+  [12 lead s0] epoch  10  loss 0.2788  val AUROC 0.9205  best 0.9242  (9s)
+  [12 lead s0] epoch  15  loss 0.2676  val AUROC 0.9310  best 0.9310  (13s)
+  [12 lead s0] epoch  20  loss 0.2444  val AUROC 0.9206  best 0.9332  (19s)
+  [12 lead s0] epoch  25  loss 0.2268  val AUROC 0.9229  best 0.9332  (25s)
+  [12 lead s0] epoch  30  loss 0.2032  val AUROC 0.9214  best 0.9334  (31s)
+  [12 lead s0] epoch  35  loss 0.1825  val AUROC 0.9214  best 0.9334  (37s)
+  [12 lead s0] stopped early at epoch 37
+  seed 0: val 0.9334  test 0.9290  (40s, 1.66M params)
+  [12 lead s1] epoch   0  loss 0.4561  val AUROC 0.8830  best 0.8830  (1s)
+  [12 lead s1] epoch   5  loss 0.3053  val AUROC 0.9238  best 0.9238  (7s)
+  [12 lead s1] epoch  10  loss 0.2807  val AUROC 0.9243  best 0.9270  (13s)
+  [12 lead s1] epoch  15  loss 0.2674  val AUROC 0.9294  best 0.9294  (19s)
+  [12 lead s1] epoch  20  loss 0.2462  val AUROC 0.9324  best 0.9344  (25s)
+  [12 lead s1] epoch  25  loss 0.2330  val AUROC 0.9264  best 0.9363  (31s)
+  [12 lead s1] epoch  30  loss 0.2106  val AUROC 0.9266  best 0.9363  (37s)
+  [12 lead s1] stopped early at epoch 33
+  seed 1: val 0.9363  test 0.9311  (41s, 1.66M params)
+  [12 lead s2] epoch   0  loss 0.4533  val AUROC 0.8880  best 0.8880  (1s)
+  [12 lead s2] epoch   5  loss 0.3088  val AUROC 0.9135  best 0.9135  (7s)
+  [12 lead s2] epoch  10  loss 0.2860  val AUROC 0.9149  best 0.9210  (13s)
+  [12 lead s2] epoch  15  loss 0.2669  val AUROC 0.9241  best 0.9268  (19s)
+  [12 lead s2] epoch  20  loss 0.2444  val AUROC 0.9323  best 0.9323  (25s)
+  [12 lead s2] epoch  25  loss 0.2247  val AUROC 0.9339  best 0.9339  (31s)
+  [12 lead s2] epoch  30  loss 0.2027  val AUROC 0.9343  best 0.9348  (37s)
+  [12 lead s2] epoch  35  loss 0.1828  val AUROC 0.9247  best 0.9348  (43s)
+  [12 lead s2] stopped early at epoch 36
+  seed 2: val 0.9348  test 0.9265  (44s, 1.66M params)
+  [12 lead s3] epoch   0  loss 0.4381  val AUROC 0.8826  best 0.8826  (1s)
+  [12 lead s3] epoch   5  loss 0.3105  val AUROC 0.9178  best 0.9178  (7s)
+  [12 lead s3] epoch  10  loss 0.2953  val AUROC 0.9277  best 0.9277  (13s)
+  [12 lead s3] epoch  15  loss 0.2673  val AUROC 0.9316  best 0.9316  (19s)
+  [12 lead s3] epoch  20  loss 0.2479  val AUROC 0.9256  best 0.9316  (25s)
+  [12 lead s3] epoch  25  loss 0.2265  val AUROC 0.9255  best 0.9336  (31s)
+  [12 lead s3] epoch  30  loss 0.2150  val AUROC 0.9345  best 0.9345  (37s)
+  [12 lead s3] epoch  35  loss 0.1874  val AUROC 0.9265  best 0.9345  (43s)
+  [12 lead s3] epoch  40  loss 0.1578  val AUROC 0.9172  best 0.9345  (49s)
+  [12 lead s3] stopped early at epoch 40
+  seed 3: val 0.9345  test 0.9278  (49s, 1.66M params)
+  [12 lead s4] epoch   0  loss 0.4586  val AUROC 0.8825  best 0.8825  (1s)
+  [12 lead s4] epoch   5  loss 0.3048  val AUROC 0.9213  best 0.9213  (7s)
+  [12 lead s4] epoch  10  loss 0.2858  val AUROC 0.9265  best 0.9268  (13s)
+  [12 lead s4] epoch  15  loss 0.2629  val AUROC 0.9297  best 0.9338  (19s)
+  [12 lead s4] epoch  20  loss 0.2455  val AUROC 0.9194  best 0.9339  (25s)
+  [12 lead s4] epoch  25  loss 0.2219  val AUROC 0.9315  best 0.9360  (31s)
+  [12 lead s4] epoch  30  loss 0.2015  val AUROC 0.9286  best 0.9360  (37s)
+  [12 lead s4] stopped early at epoch 34
+  seed 4: val 0.9360  test 0.9296  (42s, 1.66M params)
+  seeds: test AUROC 0.9288 +- 0.0016   ensemble 0.9359
+
+=== lead II only ===
+  [lead II only s0] epoch   0  loss 0.5129  val AUROC 0.8148  best 0.8148  (1s)
+  [lead II only s0] epoch   5  loss 0.4476  val AUROC 0.8379  best 0.8379  (7s)
+  [lead II only s0] epoch  10  loss 0.4311  val AUROC 0.8460  best 0.8460  (13s)
+  [lead II only s0] epoch  15  loss 0.4327  val AUROC 0.8406  best 0.8460  (19s)
+  [lead II only s0] epoch  20  loss 0.4175  val AUROC 0.8290  best 0.8460  (25s)
+  [lead II only s0] stopped early at epoch 20
+  seed 0: val 0.8460  test 0.8222  (25s, 1.65M params)
+  [lead II only s1] epoch   0  loss 0.5113  val AUROC 0.8152  best 0.8152  (1s)
+  [lead II only s1] epoch   5  loss 0.4420  val AUROC 0.8351  best 0.8388  (7s)
+  [lead II only s1] epoch  10  loss 0.4345  val AUROC 0.8352  best 0.8419  (13s)
+  [lead II only s1] epoch  15  loss 0.4259  val AUROC 0.8217  best 0.8419  (19s)
+  [lead II only s1] stopped early at epoch 16
+  seed 1: val 0.8419  test 0.8132  (20s, 1.65M params)
+  [lead II only s2] epoch   0  loss 0.5142  val AUROC 0.8168  best 0.8168  (1s)
+  [lead II only s2] epoch   5  loss 0.4440  val AUROC 0.8398  best 0.8398  (7s)
+  [lead II only s2] epoch  10  loss 0.4351  val AUROC 0.8417  best 0.8417  (13s)
+  [lead II only s2] epoch  15  loss 0.4283  val AUROC 0.8456  best 0.8478  (19s)
+  [lead II only s2] epoch  20  loss 0.4194  val AUROC 0.8199  best 0.8478  (25s)
+  [lead II only s2] stopped early at epoch 22
+  seed 2: val 0.8478  test 0.8281  (27s, 1.65M params)
+  [lead II only s3] epoch   0  loss 0.5162  val AUROC 0.8259  best 0.8259  (1s)
+  [lead II only s3] epoch   5  loss 0.4379  val AUROC 0.8240  best 0.8398  (7s)
+  [lead II only s3] epoch  10  loss 0.4382  val AUROC 0.8414  best 0.8421  (13s)
+  [lead II only s3] epoch  15  loss 0.4269  val AUROC 0.8407  best 0.8438  (19s)
+  [lead II only s3] epoch  20  loss 0.4188  val AUROC 0.8406  best 0.8480  (25s)
+  [lead II only s3] epoch  25  loss 0.4060  val AUROC 0.8268  best 0.8480  (31s)
+  [lead II only s3] stopped early at epoch 27
+  seed 3: val 0.8480  test 0.8318  (33s, 1.65M params)
+  [lead II only s4] epoch   0  loss 0.5031  val AUROC 0.8253  best 0.8253  (1s)
+  [lead II only s4] epoch   5  loss 0.4422  val AUROC 0.8427  best 0.8427  (7s)
+  [lead II only s4] epoch  10  loss 0.4400  val AUROC 0.8325  best 0.8427  (13s)
+  [lead II only s4] epoch  15  loss 0.4312  val AUROC 0.8274  best 0.8427  (19s)
+  [lead II only s4] stopped early at epoch 15
+  seed 4: val 0.8427  test 0.8117  (19s, 1.65M params)
+  seeds: test AUROC 0.8214 +- 0.0079   ensemble 0.8271
+
+=== 12 lead, no augmentation ===
+  [12 lead, no augmentation s0] epoch   0  loss 0.4205  val AUROC 0.8975  best 0.8975  (1s)
+  [12 lead, no augmentation s0] epoch   5  loss 0.2811  val AUROC 0.9160  best 0.9214  (7s)
+  [12 lead, no augmentation s0] epoch  10  loss 0.2528  val AUROC 0.9227  best 0.9268  (13s)
+  [12 lead, no augmentation s0] epoch  15  loss 0.2321  val AUROC 0.9248  best 0.9268  (18s)
+  [12 lead, no augmentation s0] epoch  20  loss 0.1966  val AUROC 0.9123  best 0.9290  (24s)
+  [12 lead, no augmentation s0] epoch  25  loss 0.1615  val AUROC 0.9251  best 0.9290  (30s)
+  [12 lead, no augmentation s0] stopped early at epoch 27
+  seed 0: val 0.9290  test 0.9264  (32s, 1.66M params)
+  [12 lead, no augmentation s1] epoch   0  loss 0.4349  val AUROC 0.8897  best 0.8897  (1s)
+  [12 lead, no augmentation s1] epoch   5  loss 0.2800  val AUROC 0.9198  best 0.9246  (7s)
+  [12 lead, no augmentation s1] epoch  10  loss 0.2567  val AUROC 0.9209  best 0.9273  (13s)
+  [12 lead, no augmentation s1] epoch  15  loss 0.2343  val AUROC 0.9219  best 0.9273  (18s)
+  [12 lead, no augmentation s1] stopped early at epoch 18
+  seed 1: val 0.9273  test 0.9190  (22s, 1.66M params)
+  [12 lead, no augmentation s2] epoch   0  loss 0.4315  val AUROC 0.8957  best 0.8957  (1s)
+  [12 lead, no augmentation s2] epoch   5  loss 0.2865  val AUROC 0.9156  best 0.9156  (7s)
+  [12 lead, no augmentation s2] epoch  10  loss 0.2569  val AUROC 0.9191  best 0.9228  (13s)
+  [12 lead, no augmentation s2] epoch  15  loss 0.2324  val AUROC 0.9291  best 0.9291  (18s)
+  [12 lead, no augmentation s2] epoch  20  loss 0.2021  val AUROC 0.9247  best 0.9291  (24s)
+  [12 lead, no augmentation s2] epoch  25  loss 0.1548  val AUROC 0.9255  best 0.9291  (30s)
+  [12 lead, no augmentation s2] stopped early at epoch 25
+  seed 2: val 0.9291  test 0.9209  (30s, 1.66M params)
+  [12 lead, no augmentation s3] epoch   0  loss 0.4161  val AUROC 0.8874  best 0.8874  (1s)
+  [12 lead, no augmentation s3] epoch   5  loss 0.2826  val AUROC 0.9102  best 0.9111  (7s)
+  [12 lead, no augmentation s3] epoch  10  loss 0.2711  val AUROC 0.9173  best 0.9229  (13s)
+  [12 lead, no augmentation s3] epoch  15  loss 0.2387  val AUROC 0.9259  best 0.9259  (19s)
+  [12 lead, no augmentation s3] epoch  20  loss 0.2014  val AUROC 0.9245  best 0.9272  (24s)
+  [12 lead, no augmentation s3] epoch  25  loss 0.1660  val AUROC 0.9174  best 0.9272  (30s)
+  [12 lead, no augmentation s3] epoch  30  loss 0.1165  val AUROC 0.9143  best 0.9287  (36s)
+  [12 lead, no augmentation s3] epoch  35  loss 0.0686  val AUROC 0.9124  best 0.9287  (42s)
+  [12 lead, no augmentation s3] stopped early at epoch 36
+  seed 3: val 0.9287  test 0.9197  (43s, 1.66M params)
+  [12 lead, no augmentation s4] epoch   0  loss 0.4346  val AUROC 0.8878  best 0.8878  (1s)
+  [12 lead, no augmentation s4] epoch   5  loss 0.2837  val AUROC 0.9220  best 0.9220  (7s)
+  [12 lead, no augmentation s4] epoch  10  loss 0.2571  val AUROC 0.9161  best 0.9220  (13s)
+  [12 lead, no augmentation s4] epoch  15  loss 0.2329  val AUROC 0.9252  best 0.9260  (18s)
+  [12 lead, no augmentation s4] epoch  20  loss 0.1996  val AUROC 0.9124  best 0.9306  (24s)
+  [12 lead, no augmentation s4] epoch  25  loss 0.1491  val AUROC 0.9223  best 0.9306  (30s)
+  [12 lead, no augmentation s4] stopped early at epoch 26
+  seed 4: val 0.9306  test 0.9243  (31s, 1.66M params)
+  seeds: test AUROC 0.9221 +- 0.0028   ensemble 0.9332
+
+=== three axes on the test fold, fold 10 ===
+
+step 2 morphology + Platt
+  n=2158  positives=550  prevalence=25.49%
+  AUROC 0.9176   AUPRC 0.8061   Brier 0.0981
+  calibration intercept +0.116 (0 is ideal), slope 1.065 (1 is ideal)
+  mean predicted risk 24.34% vs observed 25.49%
+  decision thresholds
+       pt  flagged%   sens   spec    ppv  NB model    NB all     gain
+     0.10      48.2  0.944  0.675  0.499    0.2136    0.1721  +0.0416
+     0.20      36.6  0.869  0.807  0.606    0.1855    0.0686  +0.1169
+     0.30      29.5  0.796  0.877  0.689    0.1636   -0.0645  +0.1636
+
+CNN 12 lead, raw
+  n=2158  positives=550  prevalence=25.49%
+  AUROC 0.9359   AUPRC 0.8613   Brier 0.0863
+  calibration intercept -0.211 (0 is ideal), slope 0.711 (1 is ideal)
+  mean predicted risk 26.85% vs observed 25.49%
+  decision thresholds
+       pt  flagged%   sens   spec    ppv  NB model    NB all     gain
+     0.10      42.8  0.933  0.745  0.556    0.2166    0.1721  +0.0445
+     0.20      35.6  0.878  0.823  0.629    0.1908    0.0686  +0.1222
+     0.30      31.6  0.851  0.867  0.686    0.1744   -0.0645  +0.1744
+
+CNN 12 lead + Platt
+  n=2158  positives=550  prevalence=25.49%
+  AUROC 0.9359   AUPRC 0.8613   Brier 0.0836
+  calibration intercept +0.004 (0 is ideal), slope 0.977 (1 is ideal)
+  mean predicted risk 25.46% vs observed 25.49%
+  decision thresholds
+       pt  flagged%   sens   spec    ppv  NB model    NB all     gain
+     0.10      46.0  0.945  0.706  0.524    0.2166    0.1721  +0.0445
+     0.20      36.8  0.885  0.809  0.613    0.1901    0.0686  +0.1215
+     0.30      31.1  0.849  0.873  0.695    0.1757   -0.0645  +0.1757
+
+CNN lead II only, raw
+  n=2158  positives=550  prevalence=25.49%
+  AUROC 0.8271   AUPRC 0.6603   Brier 0.1366
+  calibration intercept +0.207 (0 is ideal), slope 0.827 (1 is ideal)
+  mean predicted risk 23.05% vs observed 25.49%
+  decision thresholds
+       pt  flagged%   sens   spec    ppv  NB model    NB all     gain
+     0.10      56.7  0.885  0.542  0.398    0.1877    0.1721  +0.0157
+     0.20      38.4  0.747  0.741  0.496    0.1421    0.0686  +0.0736
+     0.30      26.6  0.604  0.850  0.578    0.1058   -0.0645  +0.1058
+
+CNN lead II only + Platt
+  n=2158  positives=550  prevalence=25.49%
+  AUROC 0.8271   AUPRC 0.6603   Brier 0.1355
+  calibration intercept +0.071 (0 is ideal), slope 0.898 (1 is ideal)
+  mean predicted risk 24.59% vs observed 25.49%
+  decision thresholds
+       pt  flagged%   sens   spec    ppv  NB model    NB all     gain
+     0.10      62.7  0.913  0.470  0.371    0.1888    0.1721  +0.0167
+     0.20      42.9  0.787  0.693  0.468    0.1435    0.0686  +0.0750
+     0.30      29.5  0.651  0.827  0.563    0.1107   -0.0645  +0.1107
+
+CNN 12 lead, no augmentation, raw
+  n=2158  positives=550  prevalence=25.49%
+  AUROC 0.9332   AUPRC 0.8536   Brier 0.0894
+  calibration intercept -0.422 (0 is ideal), slope 0.739 (1 is ideal)
+  mean predicted risk 28.40% vs observed 25.49%
+  decision thresholds
+       pt  flagged%   sens   spec    ppv  NB model    NB all     gain
+     0.10      45.4  0.936  0.711  0.526    0.2148    0.1721  +0.0427
+     0.20      38.1  0.904  0.798  0.605    0.1927    0.0686  +0.1241
+     0.30      33.5  0.873  0.849  0.664    0.1742   -0.0645  +0.1742
+
+CNN 12 lead, no augmentation + Platt
+  n=2158  positives=550  prevalence=25.49%
+  AUROC 0.9332   AUPRC 0.8536   Brier 0.0852
+  calibration intercept +0.007 (0 is ideal), slope 0.987 (1 is ideal)
+  mean predicted risk 25.42% vs observed 25.49%
+  decision thresholds
+       pt  flagged%   sens   spec    ppv  NB model    NB all     gain
+     0.10      46.8  0.936  0.692  0.510    0.2132    0.1721  +0.0411
+     0.20      36.7  0.889  0.811  0.617    0.1914    0.0686  +0.1228
+     0.30      30.9  0.845  0.874  0.697    0.1754   -0.0645  +0.1754
+
+=== paired patient bootstrap, CNN 12 lead + Platt minus step 2 ===
+  AUROC                                      +0.0184 [+0.0073, +0.0294]
+  negative absolute calibration intercept    +0.1123 [-0.1211, +0.1696]  crosses zero
+  net benefit at pt = 0.2                    +0.0046 [-0.0044, +0.0136]  crosses zero
+
+  and the two ablations against the 12 lead CNN
+  lead II only                               -0.1088 [-0.1276, -0.0905]
+  12 lead, no augmentation                   -0.0027 [-0.0068, +0.0015]  crosses zero
+
+=== by recording device, carried forward from step 1 ===
+  device              n   prev%   step 2      CNN  CNN intercept
+  CS-12             686   32.22   0.8997   0.9188         +0.130
+  CS-12   E         437   12.59   0.9234   0.9600         +0.660
+  AT-6 C 5.5        382   20.94   0.9284   0.9529         -0.487
+  AT-6     6        236   21.19   0.9181   0.9457         -0.473
+  AT-60    3        171   34.50   0.9324   0.9257         +0.300
+
+wrote figures\cnn_three_axes.png
+wrote figures\cnn_training.png
+wrote results\cnn_results.json
+wrote results\cnn_test_predictions.npz

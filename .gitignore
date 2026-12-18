@@ -1,0 +1,11 @@
+# Raw and cached signal data. PTB-XL is 2.3 GB and is published by PhysioNet
+# under ODC-BY; it is not redistributed here. data_prep/ rebuilds everything.
+data_raw/
+cache/
+
+# Local planning notes, not part of the result
+METHODS.md
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

@@ -1,0 +1,78 @@
+{
+  "step 1 floor: stats + demographics + device | logistic": {
+    "n_features": 98,
+    "hyper": 1.0,
+    "val_auroc": 0.8176225727595592,
+    "test_auroc": 0.806403211216644
+  },
+  "step 1 floor: stats + demographics + device | boosted trees": {
+    "n_features": 98,
+    "hyper": 0.0,
+    "val_auroc": 0.8662342604123425,
+    "test_auroc": 0.8496619176843057
+  },
+  "morphology only | logistic": {
+    "n_features": 103,
+    "hyper": 0.01,
+    "val_auroc": 0.8467725197177252,
+    "test_auroc": 0.8358695160560833
+  },
+  "morphology only | boosted trees": {
+    "n_features": 103,
+    "hyper": 1.0,
+    "val_auroc": 0.9129295235459619,
+    "test_auroc": 0.9117661691542289
+  },
+  "morphology + demographics | logistic": {
+    "n_features": 105,
+    "hyper": 0.01,
+    "val_auroc": 0.8535849361191827,
+    "test_auroc": 0.8415400271370421
+  },
+  "morphology + demographics | boosted trees": {
+    "n_features": 105,
+    "hyper": 0.0,
+    "val_auroc": 0.9111064987777318,
+    "test_auroc": 0.9162087290818633
+  },
+  "morphology + demographics + device | logistic": {
+    "n_features": 117,
+    "hyper": 0.1,
+    "val_auroc": 0.856020248143536,
+    "test_auroc": 0.8463839891451832
+  },
+  "morphology + demographics + device | boosted trees": {
+    "n_features": 117,
+    "hyper": 1.0,
+    "val_auroc": 0.9120923850375906,
+    "test_auroc": 0.9136861148801447
+  },
+  "morphology + stats + demographics + device | logistic": {
+    "n_features": 201,
+    "hyper": 0.1,
+    "val_auroc": 0.8556328121396615,
+    "test_auroc": 0.8544776119402986
+  },
+  "morphology + stats + demographics + device | boosted trees": {
+    "n_features": 201,
+    "hyper": 1.0,
+    "val_auroc": 0.9124994234583276,
+    "test_auroc": 0.9175621890547263
+  },
+  "delta_morph_logistic": [
+    0.039882283157689914,
+    0.024070121755046064,
+    0.05377652302660022
+  ],
+  "delta_morph_trees": [
+    0.10724816267452937,
+    0.0909267094469968,
+    0.12466259595464826
+  ],
+  "delta_everything": [
+    0.11123820540994361,
+    0.09385675819173184,
+    0.12803639105563902
+  ],
+  "best": "morphology + stats + demographics + device | boosted trees"
+}
