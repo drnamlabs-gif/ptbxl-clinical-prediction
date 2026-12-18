@@ -8,6 +8,8 @@ specific, measurable things. What happens if the model is given those instead?
 +0.111 [+0.094, +0.128] on a patient-level bootstrap. The features the model
 leans on are the ones a cardiologist would name.
 
+![median beat fiducials](figures/median_beat_fiducials.png)
+
 ## What is measured
 
 Per record: high pass at 0.5 Hz (step 1), detect R peaks on the vector magnitude

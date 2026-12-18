@@ -12,8 +12,12 @@ sha256 `2d98687a9c69c8df03dbd69e0c569b3363981a0f667861c279c747d4aec29812`.
 
 ## The three axes
 
+![three axes](steps/03_cnn1d/figures/cnn_three_axes.png)
+
 Every model in this project is reported on all three, because steps 2b, 3 and 4
-each found a case where they disagree.
+each found a case where they disagree. The figure above is the whole argument in
+one line: a discrimination gain that is real on the left, and invisible on the
+right, where the decision is actually made.
 
 - **AUROC**: how well the model ranks.
 - **Calibration**: whether the predicted number can be read as a risk.

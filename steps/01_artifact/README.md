@@ -9,6 +9,8 @@ made rather than what the heart was doing?
 **Answer: no.** The hypothesis is refuted by direct intervention. A separate and
 unexpected confound did turn up, and it is also not fatal.
 
+![artifact probes](figures/artifact_probes.png)
+
 ## Probes
 
 | Probe | What it asks | Strength |

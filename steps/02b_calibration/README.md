@@ -4,6 +4,8 @@ Three times the project had improved discrimination while calibration stayed bad
 or got worse. This step stops and fixes it, and the result is partly not what was
 expected.
 
+![calibration and net benefit](figures/calibration_and_net_benefit.png)
+
 ## 1. Diagnosis: a model property, and the cause traces back to step 0
 
 | Fold | mean predicted | observed | intercept | slope | AUROC |
